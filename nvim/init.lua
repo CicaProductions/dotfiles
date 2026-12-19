@@ -35,6 +35,23 @@ vim.pack.add({
 	{ src="https://github.com/bullets-vim/bullets.nvim"},
 })
 
+vim.lsp.config("clangd", {
+    cmd = {
+        "/opt/homebrew/opt/llvm/bin/clangd",
+        "--background-index",
+        "--clang-tidy",
+        "--completion-style=detailed",
+    },
+
+    root_markers = {
+        ".clangd",
+        "compile_commands.json",
+        ".git",
+    },
+})
+
+vim.lsp.enable("clangd")
+
 vim.opt.rtp:append(
     vim.fn.stdpath("data") .. "/site/pack/core/opt/aura-theme/packages/neovim"
 )
