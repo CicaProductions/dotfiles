@@ -15,7 +15,10 @@
                                         "optional": ["any"]
                                     }
                                 },
-                                "to": [],
+                                "to": {
+                                    "key_code": "a",
+                                    "modifiers": []
+                                },
                                 "type": "basic"
                             }
                         ]
